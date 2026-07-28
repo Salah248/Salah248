@@ -19,7 +19,7 @@
 - 💡 I turn UI designs into pixel-perfect, production-ready Flutter apps
 - 🏗️ I build with **Clean Architecture** — Services → Repository → Cubit → UI
 - 👯 Open to collaborating on **Flutter open-source projects**
-- 📄 [View my Resume](https://drive.google.com/file/d/13K0sQXlc4oEWjDL4-nxjBJNliCAXbL8h/view?usp=drive_link)
+- 📄 [View my Resume](https://drive.google.com/file/d/1Ss_Ydse1_7Kovb2O0WYh1Wrg_5Xbu_gC/view?usp=drive_link)
 
 ---
 
